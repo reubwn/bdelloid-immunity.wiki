@@ -4,3 +4,4 @@ A repository and wiki for all custom analysis and plotting scripts for the manus
 
 1. [[Install various software|1. Install various software]]
 2. [[Download raw reads and run sequence QC|2. Download raw reads and run sequence QC]]
+3. [[Run differential expression analysis|3. Run differential expression analysis]]
