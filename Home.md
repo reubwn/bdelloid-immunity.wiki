@@ -6,3 +6,4 @@ A repository for all custom analysis and plotting scripts for the manuscript 'Bd
 ## Contents
 
 [[1. Install various software|1. Install various software]]
+[[2. Download raw reads and run sequence QC|2. Download raw reads and run sequence QC]]
