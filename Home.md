@@ -9,3 +9,4 @@ A repository and wiki for all custom analysis and plotting scripts for the manus
 5. [[Plot volcano diagrams 1|5. Plot volcano diagrams 1]]
 6. [[Plot volcano diagrams 2|6. Plot volcano diagrams 2]]
 7. [[Phylogeny, structure and expression dynamics|7. Phylogeny, structure and expression dynamics]]
+8. [[Statistics and model output|8. Statistics and model output]]
