@@ -1,6 +1,6 @@
 A repository and wiki for all custom analysis and plotting scripts for the manuscript 'Bdelloid rotifers deploy horizontally acquired biosynthetic genes against a fungal pathogen' (Nowell et al. 2024).
 
-[[/images/zenodo.11402164.svg]](https://zenodo.org/doi/10.5281/zenodo.11402163)
+[[/images/zenodo.11402164.svg]]
 
 ## Contents
 
