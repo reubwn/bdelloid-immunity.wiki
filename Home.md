@@ -1,5 +1,7 @@
 A repository and wiki for all custom analysis and plotting scripts for the manuscript 'Bdelloid rotifers deploy horizontally acquired biosynthetic genes against a fungal pathogen' (Nowell et al. 2024).
 
+[[/images/zenodo.11402164.svg]]
+
 ## Contents
 
 1. [[Install various software|1. Install various software]]
@@ -10,5 +12,3 @@ A repository and wiki for all custom analysis and plotting scripts for the manus
 6. [[Plot volcano diagrams 2|6. Plot volcano diagrams 2]]
 7. [[Phylogeny, structure and expression dynamics|7. Phylogeny, structure and expression dynamics]]
 8. [[Statistics and model output|8. Statistics and model output]]
-
-[[/images/zenodo.11402164.svg]]
